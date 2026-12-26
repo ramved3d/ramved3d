@@ -1,10 +1,10 @@
-<p align="center"><a href="https://ramcelingwork.github.io"><img src="https://ramcelingwork.github.io/atm.jpg" alt="3D ATM machine" width="640"></a></p>
+<p align="center"><a href="https://ramved3d.github.io"><img src="https://ramved3d.github.io/atm.jpg" alt="3D ATM machine" width="640"></a></p>
 
 # I make 3D explainer reels with Claude
 
 Short, vertical 3D videos that show how everyday things work, from script to MP4.
 
-**[Open the website](https://ramcelingwork.github.io)** | **[Free 4-page sample (PDF)](https://ramcelingwork.github.io/3d-reel-free-sample.pdf)**
+**[Open the website](https://ramved3d.github.io)** | **[Free 4-page sample (PDF)](https://ramved3d.github.io/3d-reel-free-sample.pdf)**
 
 ## 3D Reel Banana Seekho
 
